@@ -18,7 +18,7 @@ Not all colors should be used for text or background colors. Update these arrays
 ## :checkered_flag: Starter templates
 In templates/_samples are sample paragraphs that match the base styles the design team is using in Figma. To get a jump start on common block and paragraph styles, copy one of these templates or edit the sample. They are included at the bottom of the style guide, so feel free to update, delete and modify in your project as needed.  
 
-### Sample templates
+### [Sample templates](https://github.com/thinkshout/ts_motif/tree/develop/templates/_samples)
 - sample-2-up cards
 - sample-3-up cards
 - sample-listing for search results
