@@ -3,7 +3,8 @@ The style guide is built into the base Drupal site, and renders the `styleguide.
 ## Quickly customize styles
 Update the arrays at the top of the style guide to customize it for your site. 
 
-Options to customize:
+###Options to customize:
+
 `fontStyles` 
 As you add a new font style to typography.css, adding the class name will show the style as text and as a link. 
 
