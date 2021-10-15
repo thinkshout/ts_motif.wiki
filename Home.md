@@ -5,6 +5,6 @@ This starter theme uses tokens, Style Dictionary, Tailwind and a style guide so 
 There are a few things you need to know to get the most out of this theme:
 
 - What are tokens, and how do they work?
-- Tailwind 101 -- what do I need to know to jump in?
+- [Tailwind 101](https://github.com/thinkshout/ts_motif/wiki/Tailwind-101) -- what do I need to know to jump in?
 - This looks different, [where do I find...](https://github.com/thinkshout/ts_motif/wiki/Where-do-I-find...)
 - No SASS? 😱 [SCSS -> CSS. Syntax you'll need to know](https://github.com/thinkshout/ts_motif/wiki/CSS-vs-SCSS-syntax) 
