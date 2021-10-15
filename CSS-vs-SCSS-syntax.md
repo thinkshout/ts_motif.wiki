@@ -56,3 +56,28 @@ CSS: defined and applied with custom css media queries
   color: $blue;
 }
 ```
+
+## Nesting styles
+```
+SCSS
+.field-name {
+  .field-child {
+    color: $magenta;
+  }
+}
+```
+
+```
+CSS
+.field-name {
+  & .field-child {
+    color: $magenta;
+  }
+}
+```
+
+## What about Mixins?
+Use a class instead. If styles need to be repeated, try adding a new utility, or using a reusable twig template.
+
+## What about Extends? 
+There are no extends.  
