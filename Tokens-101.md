@@ -25,12 +25,14 @@ A sample tokens file:
 ```
 
 ## How do they work?
-Updating token values
+Because tokens are defined in JSON, they can be passed easily between files and projects. For a larger scale system, the same tokens can be shared across teams to maintain multiple sites or apps. By using tokens we can define the language we use to describe our variables on all projects, and we build flexibility into our design system. 
+
+## Updating token values
+For consistency between projects, please don't change the custom property names. 
+
+**:exclamation: Changing token values changes styles across the site. Avoid changing token values once a site is in production, and if you do, talk to your team and designer first.**
 
 1. Make the change in the json file in tokens/src. 
 2. run `npm run format.tokens`
 3. Expect to see an updated CSS custom property (variable) in _generated-variables.css. 
 
-For consistency between projects, please don't change the custom property names. 
-
-**:exclamation: Changing token values changes styles across the site. Avoid changing token values once a site is in production, and if you do, talk to your team and designer first.**
