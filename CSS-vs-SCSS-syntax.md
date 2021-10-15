@@ -2,7 +2,8 @@ Syntax is slightly different from SCSS to CSS.
 
 ## Variables
 #### Defining variables
-SCSS: `$blue: #0000FF`
+SCSS: `$blue: #0000FF;`
+
 CSS: 
 ```
 :root {
