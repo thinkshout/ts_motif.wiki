@@ -29,7 +29,7 @@ A sample tokens file:
 ## [CSS](https://github.com/thinkshout/ts_motif/tree/develop/assets/css)
 _assets > css_
 
-This file structure is similar to atomic design. Base holds the foundation 🌱 , Primitives define our more complex design system pieces 🌷 , Components are reusable combinations base utilities and primitives with maybe a few custom adjustments 💐. 
+This file structure is similar to atomic design. Base holds the foundation 🌱 , Primitives define our more complex design system pieces 🌷 , Components are reusable combinations made of base utilities and primitives with maybe a few custom adjustments 💐. 
 
 Using utilities and primitives means the amount of custom code needed for components and pages will be a lot less. 
 
