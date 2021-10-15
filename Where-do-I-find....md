@@ -90,7 +90,7 @@ Components are more complex design system elements, like a card or modal. They a
 Page styles. 
 
 ## [JS](https://github.com/thinkshout/ts_motif/tree/develop/assets/js)
-assets > JS 
+_assets > JS_
 Project JavaScript
 
 ## [Templates](https://github.com/thinkshout/ts_motif/tree/develop/templates)
