@@ -10,9 +10,13 @@ As new font, button and link styles are added, simply add the new class name to 
 
 ### Customize text and bg colors
 Not all colors should be used for text or background colors. Update these arrays to show how colors should be used on the site. 
+
 `textColorsDk`: render on a white background 
+
 `textColorsLt`: render on a black background 
+
 `bgColorsDk` : render with light text
+
 `bgColorsLt` : render with dark text 
 
 ## :checkered_flag: Starter templates
