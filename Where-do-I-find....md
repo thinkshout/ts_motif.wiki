@@ -1,6 +1,6 @@
 In a Drupal project, go from the project root to `web/themes/custom/[your theme name]. Within your custom theme, you'll find:
 
-## :sparkles:[Tokens](https://github.com/thinkshout/ts_motif/tree/develop/tokens/src)
+## :sparkles:[Tokens](https://github.com/thinkshout/ts_motif/tree/develop/tokens/src):sparkles:
 
 _[theme_name] > tokens > src_
 
