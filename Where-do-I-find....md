@@ -27,7 +27,7 @@ A sample tokens file:
 ```
 
 ## [CSS](https://github.com/thinkshout/ts_motif/tree/develop/assets/css)
-_assets > css _
+_assets > css_
 
 This file structure is similar to atomic design. Base holds the foundation (lego colors and sizes), Primitives define our more complex design system pieces (custom legos), Components are reusable combinations of our standard and custom legos. 
 
