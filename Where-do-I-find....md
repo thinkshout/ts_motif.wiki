@@ -55,7 +55,7 @@ This applies padding `sm`, and at the `md` breakpoint applies medium padding.
 }
 ```
 
-### 01_primitives
+### :hibiscus: 01_primitives
 Primitives are micro-components. They are used throughout the site to build other components, and are made up of 2 or more utilities and tokens. 
 
 They include:
