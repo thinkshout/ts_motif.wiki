@@ -25,7 +25,11 @@ A sample tokens file:
 ```
 
 ## How do they work?
-Because tokens are defined in JSON, they can be passed easily between files and projects. For a larger scale system, the same tokens can be shared across teams to maintain multiple sites or apps. By using tokens we can define the language we use to describe our variables on all projects, and we build flexibility into our design system. 
+Tokens turn the most basic design pieces of the design system into data. Because tokens are defined in JSON, they can be passed easily between files and projects. Style Dictionary reads the token files, and translates them into CSS custom properties. Tailwind is passed the same token files, and uses them to configure classes for each project. Twig can be passed token files to loop through styles. 
+
+For a larger scale system, the same tokens can be shared across teams to maintain multiple sites or apps. By using a consistent set of tokens we can spend less time in QA, and create more consistency for developers between projects. 
+
+Some tokens will never change, like font weights. Others will change on each project, like colors. But the idea that our foundational design pieces should be used in the same way will be the same no matter the tech stack. 
 
 ## Updating token values
 For consistency between projects, please don't change the custom property names. 
