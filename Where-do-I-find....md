@@ -2,7 +2,7 @@ In a Drupal project, go from the project root to `web/themes/custom/[your theme 
 
 ## [Tokens](https://github.com/thinkshout/ts_motif/tree/develop/tokens/src)
 
-[theme_name] > tokens > src
+_[theme_name] > tokens > src_
 
 Tokens are JSON files that define the foundation of the design system. Each token is turned into a variable using Style Dictionary, and updated in _generated-variables.css. The tokens are also used to tell Tailwind how you want to define your base utility classes for the site. 
 
@@ -12,7 +12,7 @@ Tokens include:
 - screen sizes (e.g., md): Tailwind utility classes can be applied at a breakpoint. This lets tw know when those breakpoints should happen (md:text-black)
 
 ## [CSS](https://github.com/thinkshout/ts_motif/tree/develop/assets/css)
-assets > css 
+_assets > css _
 
 This file structure is similar to atomic design. Base holds the foundation (lego colors and sizes), Primitives define our more complex design system pieces (custom legos), Components are reusable combinations of our standard and custom legos. 
 
@@ -79,7 +79,7 @@ assets > JS
 Project JavaScript
 
 ## [Templates](https://github.com/thinkshout/ts_motif/tree/develop/templates)
-[theme_name] > templates
+_[theme_name] > templates_
 
 ### _includes
 The `_includes` directory is for templates that are reusable and "included" throughout the site. You can reuse a twig template by using this syntax. Variables are automatically passed to the included template as long as they're defined with the same name in the parent twig template. 
