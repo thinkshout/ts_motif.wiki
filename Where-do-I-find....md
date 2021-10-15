@@ -31,7 +31,7 @@ _assets > css_
 
 This file structure is similar to atomic design. Base holds the foundation (lego colors and sizes), Primitives define our more complex design system pieces (custom legos), Components are reusable combinations of our standard and custom legos. 
 
-Using utilities and primitives means the amount of custom code needed for components will be a lot less. 
+Using utilities and primitives means the amount of custom code needed for components and pages will be a lot less. 
 
 **Recommendation:** Add tailwind and utility class styles in the twig template to make the markup readable, and the CSS directory clean.  
 
