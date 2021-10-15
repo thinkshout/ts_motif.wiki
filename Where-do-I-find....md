@@ -63,7 +63,7 @@ They include:
 - Design elements
 - And typography
 
-Here's a sample of what it could look like to define a typographic style. `@apply` is used to use tailwind classes, font size and line height use CSS custom properties, and it includes a hover and focus style. 
+Here's a sample of what it could look like to define a typographic style. `@apply` is used to use tailwind classes.
 ```
 .h2 {
   @apply font-semibold;
