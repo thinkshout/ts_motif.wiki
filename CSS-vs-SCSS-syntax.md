@@ -17,20 +17,19 @@ CSS
 
 #### Using variables
 ```
-// SCSS
+SCSS
 color: $blue;
 ```
 
 ```
-//CSS
+CSS
 color: var(--blue);
 ```
 
 ## Media Queries
 
 ```
-//SCSS: 
-// defined and applied with a mixin
+SCSS: defined and applied with a mixin
 
 @mixin mq($screen) {
   @if ($screen == "md") {
@@ -49,8 +48,8 @@ color: var(--blue);
 
 
 ```
-// CSS
-// defined and applied with custom css media queries
+CSS: defined and applied with custom css media queries
+
 @custom-media --bp-md (min-width: 769px);
 
 @media (--bp-md) {
