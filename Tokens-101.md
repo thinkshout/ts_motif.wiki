@@ -1,5 +1,4 @@
-## What are tokens?
-## :sparkles:[Tokens](https://github.com/thinkshout/ts_motif/tree/develop/tokens/src):sparkles:
+## :sparkles:[What are Tokens?](https://github.com/thinkshout/ts_motif/tree/develop/tokens/src):sparkles:
 
 _[theme_name] > tokens > src_
 
