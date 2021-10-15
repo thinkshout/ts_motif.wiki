@@ -35,7 +35,7 @@ Using utilities and primitives means the amount of custom code needed for compon
 
 **Recommendation:** Add tailwind and utility class styles in the twig template to make the markup readable, and the CSS directory clean.  
 
-### 00_base :seedling: 
+### :seedling: 00_base 
 Base defines utilities for the site. 
 
 Base includes:
