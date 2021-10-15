@@ -1,6 +1,6 @@
 The style guide is built into the base Drupal site, and renders the `styleguide.html.twig` template at `/style-guide`.
 
-## :rocket: Quickly customize styles
+## :rocket: Quickly customize styles :rainbow:
 As new font, button and link styles are added, simply add the new class name to the appropriate array to get an updated style guide.  
 
 ### Customize Fonts, links, buttons
@@ -8,7 +8,7 @@ As new font, button and link styles are added, simply add the new class name to 
 `btnLinkStyles`
 `iconBtnLinkStyles`
 
-### :rainbow: Customize text and bg colors
+### Customize text and bg colors
 Not all colors should be used for text or background colors. Update these arrays to show how colors should be used on the site. 
 `textColorsDk`: render on a white background 
 `textColorsLt`: render on a black background 
