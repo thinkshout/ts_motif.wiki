@@ -12,10 +12,12 @@ CSS:
 
 #### Using variables
 SCSS: `color: $blue;`
+
 CSS: `color: var(--blue);`
 
 ## Media Queries
 SCSS: 
+
 ```
 // defined and applied with a mixin
 @mixin mq($screen) {
