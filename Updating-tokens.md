@@ -6,4 +6,4 @@
 
 For consistency between projects, please don't change the custom property names. 
 
-**Warning: Changing token values changes styles across the site. Avoid changing token values once a site is in production, and if you do, talk to your team and designer first.**
+**:exclamation: Changing token values changes styles across the site. Avoid changing token values once a site is in production, and if you do, talk to your team and designer first.**
