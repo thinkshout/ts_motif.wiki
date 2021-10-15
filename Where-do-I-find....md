@@ -11,6 +11,21 @@ Tokens include:
 - colors (e.g., --color-black): used for text color (text-black) and background color (bg-black)
 - screen sizes (e.g., md): Tailwind utility classes can be applied at a breakpoint. This lets tw know when those breakpoints should happen (md:text-black)
 
+A sample tokens file:
+
+```
+{
+  "color": {
+    "black": { "value": "#000000" },
+    "white": { "value": "#FFFFFF" },
+    "gray": {
+      "lt": { "value": "#ededed" },
+      "dk": { "value": "#444" }
+    }
+  }
+}
+```
+
 ## [CSS](https://github.com/thinkshout/ts_motif/tree/develop/assets/css)
 _assets > css _
 
