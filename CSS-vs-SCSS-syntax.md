@@ -3,12 +3,12 @@ Syntax is slightly different from SCSS to CSS.
 ## Variables
 #### Defining variables
 ```
-**SCSS **
+SCSS
 $blue: #0000FF;
 ```
 
 ```
-**CSS**
+CSS
 
 :root {
    --blue: #0000FF;
