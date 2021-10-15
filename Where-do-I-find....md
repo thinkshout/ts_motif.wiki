@@ -1,7 +1,9 @@
 In a Drupal project, go from the project root to `web/themes/custom/[your theme name]. Within your custom theme, you'll find:
 
 ## [Tokens](https://github.com/thinkshout/ts_motif/tree/develop/tokens/src)
+
 [theme_name] > tokens > src
+
 Tokens are JSON files that define the foundation of the design system. Each token is turned into a variable using Style Dictionary. The tokens are also used to tell Tailwind how we want to define our base utility classes for the site. 
 
 Tokens include:
