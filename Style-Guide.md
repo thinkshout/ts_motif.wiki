@@ -15,7 +15,7 @@ Not all colors should be used for text or background colors. Update these arrays
 `bgColorsDk` : render with light text
 `bgColorsLt` : render with dark text 
 
-## :mega: Starter templates
+## :checkered_flag: Starter templates
 In templates/_samples are sample paragraphs that match the base styles the design team is using in Figma. To get a jump start on common block and paragraph styles, copy one of these templates or edit the sample. They are included at the bottom of the style guide, so feel free to update, delete and modify in your project as needed.  
 
 ### Sample templates include:
