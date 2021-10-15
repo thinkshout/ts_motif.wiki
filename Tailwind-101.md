@@ -22,8 +22,7 @@ Use `@apply` followed by the class name. To use media queries with tailwind clas
 }
 ```
 
-## [Explore Tailwind docs](https://tailwindcss.com/docs/margin)
-
-
 ## Use /style-guide as a reference
 The style guide page was created almost entirely with tailwind and primitive classes. Use it to find common utilities, or to see how they work in action. 
+
+## [Explore Tailwind docs](https://tailwindcss.com/docs/margin)
