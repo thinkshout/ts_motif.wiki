@@ -82,11 +82,11 @@ Here's a sample of what it could look like to define a typographic style. `@appl
 ```
 
 
-### 02_components
+### :bouquet: 02_components
 Components are more complex design system elements, like a card or modal. They are used throughout the site, and are mostly built from utilities for layout and spacing, and primitives for typography and buttons. Any additional styles that are needed are added here. 
 
 
-### 03_pages
+### :deciduous_tree: 03_pages
 Page styles. 
 
 ## [JS](https://github.com/thinkshout/ts_motif/tree/develop/assets/js)
