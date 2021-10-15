@@ -33,7 +33,7 @@ This file structure is similar to atomic design. Base holds the foundation 🌱 
 
 Using utilities and primitives means the amount of custom code needed for components and pages will be a lot less. 
 
-**Recommendation:** Add tailwind and utility class styles in the twig template to make the markup readable, and the CSS directory clean.  
+**Recommendation:** Add tailwind and utility class styles in the twig template to make the markup readable, and the CSS directory clean. See [how that works in the style guide template](https://github.com/thinkshout/ts_motif/blob/d54c1eedb7e263fc2a37141705295ec4125bd50c/templates/_includes/styleguide.html.twig#L141).  
 
 ### :seedling: 00_base 
 Base defines utilities for the site. 
