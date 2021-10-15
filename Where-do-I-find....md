@@ -9,7 +9,7 @@ Tokens are JSON files that define the foundation of the design system. Each toke
 Tokens include:
 - spacer sizes (e.g., --spacer-sm): used for heights (h-sm), widths (w-sm), padding(p-sm) and margin (m-sm)
 - colors (e.g., --color-black): used for text color (text-black) and background color (bg-black)
-- screen sizes (e.g., md): This lets tailwind know at what breakpoints a utility class should be applied (md:text-black)
+- screen sizes (e.g., md): This lets tailwind know at what breakpoints a style should be applied (md:text-black)
 
 A sample tokens file:
 
