@@ -14,6 +14,12 @@ Tokens include:
 ## [CSS](https://github.com/thinkshout/ts_motif/tree/develop/assets/css)
 assets > css 
 
+This file structure is similar to atomic design. Base holds the foundation (lego colors and sizes), Primitives define our more complex design system pieces (custom legos), Components are reusable combinations of our standard and custom legos. 
+
+Using utilities and primitives means the amount of custom code needed for components will be a lot less. 
+
+**Recommendation:** Add tailwind and utility class styles in the twig template to make the markup readable, and the CSS directory clean.  
+
 ### 00_base
 Base defines utilities for the site. 
 
@@ -63,8 +69,6 @@ Here's a sample of what it could look like to define a typographic style. `@appl
 
 ### 02_components
 Components are more complex design system elements, like a card or modal. They are used throughout the site, and are mostly built from utilities for layout and spacing, and primitives for typography and buttons. Any additional styles that are needed are added here. 
-
-**Note:** most of the styles should be added in the twig template. 
 
 
 ### 03_pages
