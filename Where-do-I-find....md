@@ -5,17 +5,18 @@ In a Drupal project, go from the project root to `web/themes/custom/[your theme 
 Tokens are JSON files that define the foundation of the design system. Each token is turned into a variable using Style Dictionary. The tokens are also used to tell Tailwind how we want to define our base utility classes for the site. 
 
 Tokens include:
-- spacer sizes: used for heights, widths, padding and margin
-- colors: used for text color and background color
-- screen sizes: Tailwind utility classes can be applied at a breakpoint. This lets tw know when those breakpoints should happen
-- font weights and sizes: these are used to define our typography styles later on
+- spacer sizes (e.g., --spacer-sm): used for heights (h-sm), widths (w-sm), padding(p-sm) and margin (m-sm)
+- colors (e.g., --color-black): used for text color (text-black) and background color (bg-black)
+- screen sizes (e.g., md): Tailwind utility classes can be applied at a breakpoint. This lets tw know when those breakpoints should happen (md:text-black)
 
 ## [CSS](https://github.com/thinkshout/ts_motif/tree/develop/assets/css)
 assets > css 
 
 ### 00_base
+Base defines utilities for the site. 
+
 Base includes:
-- Generated CSS custom properties (variables). 
+- Generated CSS custom properties (variables). Style Dictionary turns our JSON into custom properties. This file gets overwritten, so don't alter it.
 - html overrides
 - a tailwind file
 - custom utilities for your project
@@ -23,32 +24,63 @@ Base includes:
 Custom utilities might include a custom layout style, or component spacing that will be reused on the site, and involves combining a few base styles into one across break points. 
 
 For example, you could add custom card padding that combines utility classes to create a consistent styles across breakpoints.
-This applies padding left and right `sm`, padding top `md`, padding bottom `lg`, and at the `md` breakpoint applies medium padding left and right, and `xl` padding top and bottom.  
+This applies padding `sm`, and at the `md` breakpoint applies medium padding.
+  
 ```
 .p-card {
-  @apply px-sm pt-md pb-lg md:px-md md:py-xl;
+  @apply p-sm md:p-md;
 }
 ```
 
 ### 01_primitives
-Primitives are micro-components. They 
+Primitives are micro-components. They are used throughout the site to build other components, and are made up of 2 or more utilities and tokens. 
+
+They include:
+- Buttons and links
+- Design elements
+- And typography
+
+Here's a sample of what it could look like to define a typographic style. `@apply` is used to use tailwind classes, font size and line height use CSS custom properties, and it includes a hover and focus style. 
+```
+.h2 {
+  @apply font-semibold;
+  font-size: var(--font-size-3xl);
+  line-height: var(--line-height-taut);
+
+  @media (--bp-md) {
+    font-size: var(--font-size-4xl);
+  }
+
+  a,
+  a & {
+    @apply hover:underline focus:underline;
+  }
+}
+```
 
 
 ### 02_components
+Components are more complex design system elements, like a card or modal. They are used throughout the site, and are mostly built from utilities for layout and spacing, and primitives for typography and buttons. Any additional styles that are needed are added here. 
+
+**Note:** most of the styles should be added in the twig template. 
+
 
 ### 03_pages
+Page styles. 
 
 ## [JS](https://github.com/thinkshout/ts_motif/tree/develop/assets/js)
 assets > JS 
+Project JavaScript
 
 ## [Templates](https://github.com/thinkshout/ts_motif/tree/develop/templates)
 [theme_name] > templates
 
 ### _includes
+The `_includes` directory is for templates that are reusable and "included" throughout the site. You can reuse a twig template by using this syntax. Variables are automatically passed to the included template as long as they're defined with the same name in the parent twig template. 
+`{% include('@ts_motif/_includes/styleguide.html.twig') %}`
+
+This directory is also the home of the styleguide template. 
 
 ### _samples
-
-
-
-![File structure of the theme directory](https://user-images.githubusercontent.com/19519395/137401721-0bf8feff-1615-43ec-a4ac-fd6a10f33f8f.png)
+Starter twig templates that match the design starter Figma file. 
 
