@@ -1,7 +1,9 @@
 The style guide is built into the base Drupal site, and renders the `styleguide.html.twig` template at `/style-guide`.
 
 ## :rocket: Quickly customize styles :rainbow:
-As new font, button and link styles are added, simply add the new class name to the appropriate array to get an updated style guide.  
+As new font, button and link styles are added, simply add the new class name to the appropriate array to get an updated style guide. 
+
+**Note:** tailwind created classes won't render in the style guide until they're used elsewhere on the site. Purge will remove them before the loop runs.   
 
 ### Customize Fonts, links, buttons
 `fontStyles` 
