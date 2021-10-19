@@ -70,7 +70,7 @@ SCSS
 ```
 CSS
 .field-name {
-  & .field-child {
+  .field-child {
     color: $magenta;
   }
 }
