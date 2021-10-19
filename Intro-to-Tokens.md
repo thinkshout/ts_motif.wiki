@@ -2,7 +2,9 @@
 
 _[theme_name] > tokens > src_
 
-Tokens are JSON files that define the foundation of the design system. Each token is turned into a variable using Style Dictionary, and updated in _generated-variables.css. The tokens are also used to tell Tailwind how you want to define your base utility classes for the site. 
+Tokens are the simplest form of a design decision on a site. Each token has a design property, like color: red. That color can be used to create red, text, a red background and a red border. But it starts with a simple design decision. 
+
+Tokens live in JSON files that define the foundation of the design system. Each token is turned into a variable using Style Dictionary, and updated in _generated-variables.css. The tokens are also used to tell Tailwind how you want to define your base utility classes for the site. 
 
 Tokens include:
 - spacer sizes (e.g., --spacer-sm): used for heights (h-sm), widths (w-sm), padding(p-sm) and margin (m-sm)
