@@ -1,4 +1,4 @@
-The style guide is built into the base Drupal site, and renders the `styleguide.html.twig` template at `/style-guide`.
+The style guide is built into the base Drupal site, and renders the `styleguide.html.twig` template at `/styleguide`.
 
 ## :rocket: Quickly customize styles :rainbow:
 As new font, button and link styles are added, simply add the new class name to the appropriate array to get an updated style guide. 
